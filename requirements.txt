@@ -1,0 +1,7 @@
+# Versions the published results were produced with (Python 3.11.0)
+pandas==3.0.6
+numpy==2.4.3
+scipy==1.17.1
+scikit-learn==1.9.1
+matplotlib==3.10.8
+yfinance==1.2.0

@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you refer to this study, please cite it as below."
+title: "Can Machine Learning Tell Which Breakouts Will Follow Through? The Turtle breakout signal on 18 ETFs, 2010-2026"
+authors:
+  - family-names: Sheylar
+    given-names: David
+date-released: 2026-09-25
+license: MIT
+type: software
+keywords:
+  - quantitative finance
+  - trend following
+  - machine learning
+  - pre-registration
+  - backtesting
